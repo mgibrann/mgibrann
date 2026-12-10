@@ -1,32 +1,56 @@
-<h2 align="center">👋 Hi there, I'm Gibran 👋</h2>
-<h3 align="center">A software developer who has a high interest in website and mobile development</h3>
+<h1 align="center">Muhamad Taopik Gibran</h1>
 
-### Reach Me On
+<p align="center">
+  <strong>Software Engineer · Full-Stack Web & Mobile · LLM Integration</strong><br>
+  4+ years in production · 2.5 years remote with clients in Japan
+</p>
 
-[<img align="left" alt="Visual Studio Code" width="26px" src="https://www.freepnglogos.com/uploads/logo-internet-png/logo-internet-chemiphase-updated-website-goes-live-chemiphase-ltd-12.png" />](mgibran.xyz)
-[<img align="left" alt="Visual Studio Code" width="26px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Gmail_icon_%282020%29.svg/2560px-Gmail_icon_%282020%29.svg.png" />](mailto:gibrantaopik@gmail.com)
-[<img align="left" alt="Visual Studio Code" width="26px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/768px-LinkedIn_logo_initials.png" />](https://www.linkedin.com/in/muhamad-taopik-gibran-995289150/)
-[<img align="left" alt="Visual Studio Code" width="26px" src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" />](https://www.instagram.com/mgibrannnnn/)
-<br/>
+<p align="center">
+  <a href="https://mgibran.dev"><img src="https://img.shields.io/badge/Portfolio-mgibran.dev-111827?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/muhamad-taopik-gibran-995289150/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:gibrantaopik@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-### Languages and Tools:
+---
 
-[<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />](https://code.visualstudio.com/)
-[<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />]()
-[<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />]()
-[<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />](https://www.javascript.com/)
-[<img align="left" alt="React" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" />](https://reactjs.org/)
-[<img align="left" alt="Tailwind" width="26px" src="https://iconape.com/wp-content/files/an/351546/svg/tailwind-css-seeklogo.com.svg" />](https://tailwindcss.com/)
-[<img align="left" alt="React Native" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react-native/react-native.png" />](https://reactnative.dev/)
-[<img align="left" alt="Firebase" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/firebase/firebase.png" />](https://firebase.google.com/)
-[<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />]()
-[<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />](https://github.com)
+## About
 
-<br/>
+I build web and mobile applications and take them from requirements to production. My recent work spans **healthcare, HR tech, and EdTech**, mostly in TypeScript and Python.
 
-### Stats
+- **Remote, cross-border delivery:** 2.5 years working with clients in Japan
+- **End-to-end ownership:** led a 3-person team as PM, full-stack developer, and DevOps
+- **AI in real products:** RAG, embeddings, OpenAI, and Google Gemini
+- **Deployment:** Vercel, AWS, Google Cloud, Cloudflare, Railway, and Supabase
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=mgibrann&show_icons=true&theme=prussian&hide_border=true)
+## Tech Stack
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=mgibrann&show_icons=true&locale=en&layout=compact" alt="www" /></p>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mgibrann&label=Profile%20views&color=0e75b6&style=flat" alt="www" /> </p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,py,go,react,nextjs,tailwind,nodejs,nestjs,fastapi,laravel,postgres,redis,prisma,aws,gcp,cloudflare,docker,githubactions&perline=9" alt="TypeScript, Python, Go, React, Next.js, Tailwind CSS, Node.js, NestJS, FastAPI, Laravel, PostgreSQL, Redis, Prisma, AWS, Google Cloud, Cloudflare, Docker, GitHub Actions">
+</p>
+
+| Area | Tools |
+| --- | --- |
+| **Languages** | TypeScript, JavaScript, Python, Go, SQL |
+| **AI & LLM** | OpenAI API, Google Gemini, RAG, embeddings, pgvector, Qdrant |
+| **Frontend & Mobile** | React, Next.js, React Native, Tailwind CSS, shadcn/ui, PWA |
+| **Backend** | Node.js, NestJS, FastAPI, tRPC, Laravel, Go, REST, OpenAPI |
+| **Data** | PostgreSQL, MySQL, Redis, Firebase, Prisma ORM |
+| **Cloud & DevOps** | AWS (EC2, S3), Google Cloud (Cloud Run, Cloud Storage), Vercel, Supabase, Firebase, Railway, Cloudflare, Docker, GitHub Actions |
+| **Testing** | Jest, Vitest, pytest, React Testing Library, Cypress, Appium, Maestro |
+| **AI-Assisted Development** | Claude Code, Cursor, Codex, Antigravity |
+
+## GitHub Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mgibrann&theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mgibrann&theme=default" alt="GitHub contribution overview">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=mgibrann&theme=github-dark-blue&hide_border=true">
+    <img src="https://streak-stats.demolab.com/?user=mgibrann&theme=default&hide_border=true" alt="GitHub contribution streak">
+  </picture>
+</p>
